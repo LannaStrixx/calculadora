@@ -1,3 +1,3 @@
 # projeto calculadora cientifica
 
-criado por Lanna
+criado por Jhenny
